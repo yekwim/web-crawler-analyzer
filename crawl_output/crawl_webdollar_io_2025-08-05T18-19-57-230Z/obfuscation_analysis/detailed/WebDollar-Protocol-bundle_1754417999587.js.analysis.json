@@ -1,0 +1,59 @@
+{
+  "detectedTechniques": [
+    "string_obfuscation",
+    "control_flow_obfuscation",
+    "dynamic_evaluation",
+    "encoding_obfuscation",
+    "dead_code_injection",
+    "anti_debug"
+  ],
+  "suspiciousScore": 0.7500000000000001,
+  "details": {
+    "stringObfuscation": {
+      "hexStrings": 87,
+      "unicodeStrings": 291,
+      "charCodes": 15,
+      "base64": 2,
+      "splitJoin": 0
+    },
+    "controlFlow": {
+      "switchStatements": 96,
+      "deepNesting": 741,
+      "labeledStatements": 7916,
+      "breakContinue": 91
+    },
+    "dynamicEvaluation": {
+      "eval": 2,
+      "function": 74,
+      "setTimeout": 0,
+      "setInterval": 0
+    },
+    "encodingObfuscation": {
+      "base64Decode": 2,
+      "unescape": 4,
+      "decodeURI": 21,
+      "parseInt": 11
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 2168,
+      "alwaysFalseIf": 24,
+      "alwaysTrueIf": 54
+    },
+    "antiDebug": {
+      "debuggerStatement": 1,
+      "consoleLog": 198,
+      "devtools": 0,
+      "timing": 20
+    }
+  },
+  "metrics": {
+    "totalLines": 21988,
+    "nonEmptyLines": 21988,
+    "totalCharacters": 3950436,
+    "averageLineLength": 178.66331635437513,
+    "entropy": 5.591349271561419
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_webdollar_io_2025-08-05T18-19-57-230Z/js/WebDollar-Protocol-bundle_1754417999587.js",
+  "fileType": "javascript",
+  "size": 3950436
+}

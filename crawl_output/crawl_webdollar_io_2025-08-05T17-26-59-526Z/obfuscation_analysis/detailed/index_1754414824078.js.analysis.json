@@ -1,0 +1,15 @@
+{
+  "detectedTechniques": [],
+  "suspiciousScore": 0,
+  "details": {},
+  "metrics": {
+    "totalLines": 1,
+    "nonEmptyLines": 1,
+    "totalCharacters": 56,
+    "averageLineLength": 56,
+    "entropy": 4.712993984287172
+  },
+  "filePath": "crawl_output/crawl_webdollar_io_2025-08-05T17-26-59-526Z/js/index_1754414824078.js",
+  "fileType": "javascript",
+  "size": 56
+}

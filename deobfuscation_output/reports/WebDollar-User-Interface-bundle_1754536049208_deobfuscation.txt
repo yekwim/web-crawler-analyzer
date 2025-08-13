@@ -1,0 +1,15 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: WebDollar-User-Interface-bundle_1754536049208
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- hex_string_decoding
+- unicode_string_decoding
+- split_join_simplification
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 738839 bytes
+- Tamanho final: 814968 bytes
+- Redução: -10.3%
+

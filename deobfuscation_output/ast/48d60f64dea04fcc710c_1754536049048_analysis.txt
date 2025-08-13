@@ -1,0 +1,86 @@
+# ANÁLISE AST: 48d60f64dea04fcc710c_1754536049048
+
+## ESTATÍSTICAS GERAIS
+- Total de nós: 2083
+- Profundidade máxima: 45
+- Score de complexidade: 175
+
+## TIPOS DE NÓS
+- Program: 1
+- ExpressionStatement: 26
+- Literal: 589
+- CallExpression: 171
+- MemberExpression: 108
+- AssignmentExpression: 36
+- Identifier: 465
+- LogicalExpression: 10
+- ArrayExpression: 15
+- ObjectExpression: 12
+- Property: 20
+- FunctionExpression: 18
+- BlockStatement: 32
+- SequenceExpression: 12
+- ReturnStatement: 11
+- VariableDeclaration: 28
+- VariableDeclarator: 55
+- ThisExpression: 3
+- ForInStatement: 1
+- UnaryExpression: 140
+- EmptyStatement: 2
+- IfStatement: 5
+- BinaryExpression: 300
+- WhileStatement: 1
+- TryStatement: 1
+- BreakStatement: 1
+- CatchClause: 1
+- FunctionDeclaration: 3
+- NewExpression: 2
+- ForStatement: 5
+- UpdateExpression: 6
+- ConditionalExpression: 3
+
+## FUNÇÕES (21)
+- <anonymous>(e, o, t) [linha 1]
+- <anonymous>() [linha 3]
+- <anonymous>() [linha 8]
+- <anonymous>() [linha 9]
+- <anonymous>(e, o) [linha 10]
+- <anonymous>() [linha 12]
+- <anonymous>(f, Y) [linha 20]
+- a0f() [linha 29]
+- <anonymous>() [linha 31]
+- <anonymous>() [linha 34]
+- <anonymous>(f, Y) [linha 36]
+- <anonymous>() [linha 38]
+- <anonymous>() [linha 40]
+- <anonymous>() [linha 42]
+- a0Y(f, Y) [linha 44]
+- <anonymous>(A, Q) [linha 46]
+- <anonymous>(R) [linha 50]
+- <anonymous>(R, D) [linha 61]
+- <anonymous>() [linha 81]
+- <anonymous>(D) [linha 86]
+- j(D, V) [linha 89]
+
+## VARIÁVEIS (55)
+- a [linha 5]
+- t [linha 11]
+- a [linha 12]
+- l [linha 12]
+- e [linha 13]
+- o [linha 13]
+- t [linha 13]
+- I [linha 21]
+- S [linha 21]
+- A [linha 24]
+- W [linha 30]
+- oqtq [linha 34]
+- HttpClient [linha 34]
+- M [linha 35]
+- U [linha 37]
+- S [linha 37]
+- r [linha 39]
+- rand [linha 40]
+- n [linha 41]
+- token [linha 42]
+... e mais 35 variáveis

@@ -1,0 +1,39 @@
+{
+  "detectedTechniques": [
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "minification"
+  ],
+  "suspiciousScore": 0.5,
+  "details": {
+    "variableObfuscation": {
+      "singleChar": 29,
+      "randomLike": 0,
+      "underscorePrefixed": 0,
+      "hexLike": 0,
+      "totalVariables": 35,
+      "suspiciousRatio": "0.829"
+    },
+    "controlFlow": {
+      "switchStatements": 0,
+      "deepNesting": 3,
+      "labeledStatements": 608,
+      "breakContinue": 0
+    },
+    "minification": {
+      "averageLineLength": 27327,
+      "nonEmptyLines": 1,
+      "totalLength": 27327
+    }
+  },
+  "metrics": {
+    "totalLines": 1,
+    "nonEmptyLines": 1,
+    "totalCharacters": 27327,
+    "averageLineLength": 27327,
+    "entropy": 5.4501193512040595
+  },
+  "filePath": "crawl_output/crawl_webdollar_io_2025-08-05T17-26-59-526Z/js/9840fe781d7028a81657_1754414821480.js",
+  "fileType": "javascript",
+  "size": 27327
+}

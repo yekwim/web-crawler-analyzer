@@ -1,0 +1,120 @@
+# RELATÓRIO DE ANÁLISE DE OFUSCAÇÃO
+
+Gerado em: 2025-08-07T01:11:42.638Z
+
+## RESUMO
+- Total de arquivos analisados: 19
+- Arquivos suspeitos: 9
+- Técnicas detectadas: variable_obfuscation, control_flow_obfuscation, minification, dead_code_injection, string_obfuscation, dynamic_evaluation, encoding_obfuscation, anti_debug
+
+## ARQUIVOS SUSPEITOS
+
+### 96a890064a0af5128b83_1754457907485.js (Score: 100.0%)
+- Tipo: javascript
+- Tamanho: 461706 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection, anti_debug
+- Detalhes:
+  - stringObfuscation: {"hexStrings":2,"unicodeStrings":53,"charCodes":0,"base64":0,"splitJoin":2}
+  - variableObfuscation: {"singleChar":1480,"randomLike":0,"underscorePrefixed":26,"hexLike":0,"totalVariables":2224,"suspiciousRatio":"0.677"}
+  - controlFlow: {"switchStatements":67,"deepNesting":157,"labeledStatements":8310,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":5,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":0,"unescape":3,"decodeURI":2,"parseInt":0}
+  - minification: {"averageLineLength":230852.5,"nonEmptyLines":2,"totalLength":461706}
+  - deadCode: {"unreachableAfterReturn":1015,"alwaysFalseIf":0,"alwaysTrueIf":0}
+  - antiDebug: {"debuggerStatement":0,"consoleLog":0,"devtools":8,"timing":4}
+
+### WebDollar-User-Interface-bundle_1754457906726.js (Score: 100.0%)
+- Tipo: javascript
+- Tamanho: 738839 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection, anti_debug
+- Detalhes:
+  - stringObfuscation: {"hexStrings":1,"unicodeStrings":73,"charCodes":0,"base64":0,"splitJoin":1}
+  - variableObfuscation: {"singleChar":2542,"randomLike":0,"underscorePrefixed":23,"hexLike":0,"totalVariables":3039,"suspiciousRatio":"0.844"}
+  - controlFlow: {"switchStatements":64,"deepNesting":187,"labeledStatements":14030,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":10,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":0,"unescape":6,"decodeURI":3,"parseInt":1}
+  - minification: {"averageLineLength":26386.14285714286,"nonEmptyLines":28,"totalLength":738839}
+  - deadCode: {"unreachableAfterReturn":1305,"alwaysFalseIf":0,"alwaysTrueIf":0}
+  - antiDebug: {"debuggerStatement":0,"consoleLog":21,"devtools":8,"timing":4}
+
+### e5a4ad3d5f85bbf73a27_1754457908379.js (Score: 90.0%)
+- Tipo: javascript
+- Tamanho: 326552 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, minification, dead_code_injection, anti_debug
+- Detalhes:
+  - stringObfuscation: {"hexStrings":0,"unicodeStrings":23,"charCodes":0,"base64":0,"splitJoin":0}
+  - variableObfuscation: {"singleChar":1084,"randomLike":0,"underscorePrefixed":13,"hexLike":0,"totalVariables":1444,"suspiciousRatio":"0.760"}
+  - controlFlow: {"switchStatements":7,"deepNesting":61,"labeledStatements":2702,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":5,"setTimeout":0,"setInterval":0}
+  - minification: {"averageLineLength":163275.5,"nonEmptyLines":2,"totalLength":326552}
+  - deadCode: {"unreachableAfterReturn":506,"alwaysFalseIf":0,"alwaysTrueIf":0}
+  - antiDebug: {"debuggerStatement":0,"consoleLog":2,"devtools":8,"timing":2}
+
+### modules.a3cb6dcf71aec7e1a87f_1754457909120.js (Score: 83.0%)
+- Tipo: javascript
+- Tamanho: 230597 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":1060,"randomLike":0,"underscorePrefixed":8,"hexLike":0,"totalVariables":1074,"suspiciousRatio":"0.994"}
+  - controlFlow: {"switchStatements":9,"deepNesting":76,"labeledStatements":1607,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":9,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":1,"unescape":2,"decodeURI":8,"parseInt":3}
+  - minification: {"averageLineLength":76864.33333333333,"nonEmptyLines":3,"totalLength":230597}
+  - deadCode: {"unreachableAfterReturn":550,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### WebDollar-Protocol-bundle_1754457907387.js (Score: 75.0%)
+- Tipo: javascript
+- Tamanho: 3950436 bytes
+- Técnicas: string_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, dead_code_injection, anti_debug
+- Detalhes:
+  - stringObfuscation: {"hexStrings":87,"unicodeStrings":291,"charCodes":15,"base64":2,"splitJoin":0}
+  - controlFlow: {"switchStatements":96,"deepNesting":741,"labeledStatements":7916,"breakContinue":91}
+  - dynamicEvaluation: {"eval":2,"function":74,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":2,"unescape":4,"decodeURI":21,"parseInt":11}
+  - deadCode: {"unreachableAfterReturn":2168,"alwaysFalseIf":24,"alwaysTrueIf":54}
+  - antiDebug: {"debuggerStatement":1,"consoleLog":198,"devtools":0,"timing":20}
+
+### argon2-asm.min_1754457915922.js (Score: 73.0%)
+- Tipo: javascript
+- Tamanho: 97364 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":143,"randomLike":1,"underscorePrefixed":2,"hexLike":0,"totalVariables":473,"suspiciousRatio":"0.309"}
+  - controlFlow: {"switchStatements":6,"deepNesting":26,"labeledStatements":95,"breakContinue":16}
+  - dynamicEvaluation: {"eval":2,"function":0,"setTimeout":0,"setInterval":0}
+  - minification: {"averageLineLength":10817,"nonEmptyLines":9,"totalLength":97364}
+  - deadCode: {"unreachableAfterReturn":195,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### js_1754457908825.js (Score: 73.0%)
+- Tipo: javascript
+- Tamanho: 273320 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, encoding_obfuscation, dead_code_injection
+- Detalhes:
+  - stringObfuscation: {"hexStrings":6,"unicodeStrings":1,"charCodes":6,"base64":1,"splitJoin":2}
+  - variableObfuscation: {"singleChar":1892,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":3179,"suspiciousRatio":"0.595"}
+  - controlFlow: {"switchStatements":33,"deepNesting":95,"labeledStatements":1675,"breakContinue":40}
+  - encodingObfuscation: {"base64Decode":1,"unescape":0,"decodeURI":10,"parseInt":0}
+  - deadCode: {"unreachableAfterReturn":1113,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### js_1754457909610.js (Score: 73.0%)
+- Tipo: javascript
+- Tamanho: 377323 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, encoding_obfuscation, dead_code_injection
+- Detalhes:
+  - stringObfuscation: {"hexStrings":151,"unicodeStrings":1,"charCodes":7,"base64":1,"splitJoin":1}
+  - variableObfuscation: {"singleChar":2436,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":3772,"suspiciousRatio":"0.646"}
+  - controlFlow: {"switchStatements":43,"deepNesting":129,"labeledStatements":2098,"breakContinue":53}
+  - encodingObfuscation: {"base64Decode":1,"unescape":0,"decodeURI":10,"parseInt":0}
+  - deadCode: {"unreachableAfterReturn":1344,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### analytics_1754457909830.js (Score: 63.0%)
+- Tipo: javascript
+- Tamanho: 52310 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, encoding_obfuscation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":292,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":400,"suspiciousRatio":"0.730"}
+  - controlFlow: {"switchStatements":7,"deepNesting":27,"labeledStatements":250,"breakContinue":17}
+  - encodingObfuscation: {"base64Decode":0,"unescape":0,"decodeURI":6,"parseInt":0}
+  - minification: {"averageLineLength":506.84466019417476,"nonEmptyLines":103,"totalLength":52310}
+  - deadCode: {"unreachableAfterReturn":152,"alwaysFalseIf":0,"alwaysTrueIf":0}
+

@@ -1,0 +1,12 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: 455b4e2aa0f26c318d1a_1754536071205
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 15161 bytes
+- Tamanho final: 16021 bytes
+- Redução: -5.7%
+

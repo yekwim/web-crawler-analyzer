@@ -1,0 +1,114 @@
+# ANÁLISE AST: 8e8d83f93d9270406ef2_1754457907402
+
+## ESTATÍSTICAS GERAIS
+- Total de nós: 4555
+- Profundidade máxima: 45
+- Score de complexidade: 271
+
+## TIPOS DE NÓS
+- Program: 1
+- ExpressionStatement: 40
+- Literal: 982
+- CallExpression: 359
+- MemberExpression: 359
+- AssignmentExpression: 49
+- Identifier: 1300
+- LogicalExpression: 37
+- ArrayExpression: 73
+- ObjectExpression: 168
+- Property: 308
+- FunctionExpression: 47
+- BlockStatement: 61
+- ReturnStatement: 27
+- VariableDeclaration: 38
+- VariableDeclarator: 86
+- SequenceExpression: 20
+- ThisExpression: 72
+- UnaryExpression: 154
+- BinaryExpression: 321
+- ConditionalExpression: 24
+- ForStatement: 6
+- UpdateExpression: 7
+- EmptyStatement: 2
+- IfStatement: 5
+- WhileStatement: 1
+- TryStatement: 1
+- BreakStatement: 1
+- CatchClause: 1
+- FunctionDeclaration: 3
+- NewExpression: 2
+
+## FUNÇÕES (50)
+- <anonymous>(e, t, a) [linha 1]
+- <anonymous>() [linha 3]
+- <anonymous>() [linha 6]
+- <anonymous>() [linha 15]
+- <anonymous>() [linha 42]
+- <anonymous>() [linha 50]
+- <anonymous>(e, t, a) [linha 58]
+- <anonymous>() [linha 60]
+- <anonymous>() [linha 63]
+- <anonymous>() [linha 73]
+- <anonymous>(e) [linha 75]
+- <anonymous>() [linha 79]
+- <anonymous>(t, i) [linha 85]
+- <anonymous>(a) [linha 88]
+- <anonymous>() [linha 91]
+- <anonymous>() [linha 96]
+- <anonymous>() [linha 97]
+- <anonymous>() [linha 98]
+- <anonymous>() [linha 99]
+- <anonymous>(e, t, a) [linha 100]
+- <anonymous>() [linha 101]
+- <anonymous>(t) [linha 102]
+- <anonymous>(t) [linha 103]
+- <anonymous>() [linha 103]
+- <anonymous>(e, t, a) [linha 168]
+- <anonymous>() [linha 170]
+- <anonymous>() [linha 175]
+- <anonymous>() [linha 176]
+- <anonymous>() [linha 177]
+- <anonymous>(t) [linha 179]
+- <anonymous>() [linha 182]
+- <anonymous>(e, t) [linha 186]
+- <anonymous>(e, t, a) [linha 187]
+- <anonymous>() [linha 188]
+- <anonymous>() [linha 195]
+- <anonymous>(f, Y) [linha 203]
+- a0f() [linha 212]
+- <anonymous>() [linha 214]
+- <anonymous>() [linha 217]
+- <anonymous>(f, Y) [linha 219]
+- <anonymous>() [linha 221]
+- <anonymous>() [linha 223]
+- <anonymous>() [linha 225]
+- a0Y(f, Y) [linha 227]
+- <anonymous>(A, Q) [linha 229]
+- <anonymous>(R) [linha 233]
+- <anonymous>(R, D) [linha 244]
+- <anonymous>() [linha 264]
+- <anonymous>(D) [linha 269]
+- j(D, V) [linha 272]
+
+## VARIÁVEIS (86)
+- i [linha 5]
+- s [linha 6]
+- e [linha 7]
+- t [linha 7]
+- a [linha 7]
+- e [linha 16]
+- t [linha 16]
+- a [linha 16]
+- e [linha 43]
+- t [linha 43]
+- a [linha 43]
+- e [linha 51]
+- t [linha 51]
+- a [linha 51]
+- i [linha 62]
+- s [linha 77]
+- l [linha 77]
+- e [linha 80]
+- t [linha 80]
+- a [linha 80]
+... e mais 66 variáveis

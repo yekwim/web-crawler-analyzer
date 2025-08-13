@@ -1,0 +1,13 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: analytics_1754457909830
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- hex_string_decoding
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 52310 bytes
+- Tamanho final: 57412 bytes
+- Redução: -9.8%
+

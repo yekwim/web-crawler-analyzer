@@ -1,0 +1,24 @@
+{
+  "detectedTechniques": [
+    "control_flow_obfuscation"
+  ],
+  "suspiciousScore": 0.25,
+  "details": {
+    "controlFlow": {
+      "switchStatements": 0,
+      "deepNesting": 0,
+      "labeledStatements": 18,
+      "breakContinue": 0
+    }
+  },
+  "metrics": {
+    "totalLines": 26,
+    "nonEmptyLines": 25,
+    "totalCharacters": 1059,
+    "averageLineLength": 41.36,
+    "entropy": 5.37077486901349
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery.ui.datepicker-pt-BR_1754417747781.js",
+  "fileType": "javascript",
+  "size": 1059
+}

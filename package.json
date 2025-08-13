@@ -1,0 +1,99 @@
+{
+  "name": "web-crawler-obfuscation-analyzer",
+  "version": "1.0.0",
+  "description": "Advanced web crawler with JavaScript and WebAssembly obfuscation analysis capabilities",
+  "main": "src/main.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "scripts": {
+    "start": "node src/main.js",
+    "crawl": "node src/crawler.js",
+    "analyze": "node src/obfuscation_analyzer.js",
+    "test": "node test_runner.js run-tests",
+    "test:quick": "node test_runner.js quick-test",
+    "test:site": "node test_runner.js create-test-site",
+    "setup": "node scripts/setup.js",
+    "clean": "node scripts/cleanup.js",
+    "help": "node test_runner.js help"
+  },
+  "keywords": [
+    "web-crawler",
+    "obfuscation-detection",
+    "javascript-analysis",
+    "webassembly-analysis",
+    "security-analysis",
+    "malware-detection",
+    "puppeteer",
+    "wasm",
+    "static-analysis"
+  ],
+  "author": "Web Security Analyzer Team",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.3.8",
+    "chalk": "^4.1.2",
+    "yargs": "^17.7.2",
+    "progress": "^2.0.3",
+    "cli-table3": "^0.6.3",
+    "inquirer": "^8.2.6",
+    "fs-extra": "^11.1.1",
+    "mime-types": "^2.1.35",
+    "user-agents": "^1.0.1422",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "eslint": "^8.49.0",
+    "eslint-config-standard": "^17.1.0",
+    "eslint-plugin-import": "^2.28.1",
+    "eslint-plugin-node": "^11.1.0",
+    "eslint-plugin-promise": "^6.1.1",
+    "nodemon": "^3.0.1",
+    "jsdoc": "^4.0.2"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.32.6"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/web-crawler-obfuscation-analyzer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/web-crawler-obfuscation-analyzer/issues"
+  },
+  "homepage": "https://github.com/your-username/web-crawler-obfuscation-analyzer#readme",
+  "bin": {
+    "webcrawler": "./src/main.js",
+    "obfuscation-analyzer": "./src/obfuscation_analyzer.js"
+  },
+  "files": [
+    "src/",
+    "config/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "jest": {
+    "testEnvironment": "node",
+    "testMatch": [
+      "**/tests/**/*.test.js"
+    ],
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/**/*.test.js"
+    ]
+  },
+  "eslintConfig": {
+    "extends": "standard",
+    "env": {
+      "node": true,
+      "jest": true
+    },
+    "rules": {
+      "no-console": "off",
+      "prefer-const": "error"
+    }
+  }
+}

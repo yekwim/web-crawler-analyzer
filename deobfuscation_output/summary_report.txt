@@ -1,0 +1,17 @@
+# RELATÓRIO RESUMO DE PROCESSAMENTO
+
+Gerado em: 2025-08-13T15:38:39.989Z
+
+## ESTATÍSTICAS
+- Arquivos processados: 34
+- Arquivos deofuscados: 34
+- ASTs geradas: 19
+- Erros encontrados: 0
+
+Taxa de sucesso na deofuscação: 100.0%
+
+## ARQUIVOS GERADOS
+- Códigos deofuscados: ./deobfuscated/
+- ASTs e análises: ./ast/
+- Estruturas WASM: ./wasm_analysis/
+- Relatórios detalhados: ./reports/

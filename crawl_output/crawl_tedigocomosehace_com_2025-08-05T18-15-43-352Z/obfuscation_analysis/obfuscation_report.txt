@@ -1,0 +1,56 @@
+# RELATÓRIO DE ANÁLISE DE OFUSCAÇÃO
+
+Gerado em: 2025-08-05T18:15:51.047Z
+
+## RESUMO
+- Total de arquivos analisados: 7
+- Arquivos suspeitos: 4
+- Técnicas detectadas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, dead_code_injection, string_obfuscation, encoding_obfuscation, minification
+
+## ARQUIVOS SUSPEITOS
+
+### common.min_1754417747746.js (Score: 93.0%)
+- Tipo: javascript
+- Tamanho: 14224 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, dead_code_injection
+- Detalhes:
+  - stringObfuscation: {"hexStrings":144,"unicodeStrings":218,"charCodes":3,"base64":1,"splitJoin":0}
+  - variableObfuscation: {"singleChar":22,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":35,"suspiciousRatio":"0.629"}
+  - controlFlow: {"switchStatements":0,"deepNesting":1,"labeledStatements":46,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":1,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":1,"unescape":1,"decodeURI":2,"parseInt":0}
+  - deadCode: {"unreachableAfterReturn":23,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### jquery-ui-1.10.4.custom.min_1754417748245.js (Score: 83.0%)
+- Tipo: javascript
+- Tamanho: 236099 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":485,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":500,"suspiciousRatio":"0.970"}
+  - controlFlow: {"switchStatements":21,"deepNesting":24,"labeledStatements":2090,"breakContinue":1}
+  - dynamicEvaluation: {"eval":0,"function":19,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":0,"unescape":0,"decodeURI":2,"parseInt":6}
+  - minification: {"averageLineLength":1086.8617511520738,"nonEmptyLines":217,"totalLength":236099}
+  - deadCode: {"unreachableAfterReturn":228,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### jquery.min_1754417747779.js (Score: 73.0%)
+- Tipo: javascript
+- Tamanho: 85683 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":272,"randomLike":0,"underscorePrefixed":2,"hexLike":0,"totalVariables":338,"suspiciousRatio":"0.811"}
+  - controlFlow: {"switchStatements":0,"deepNesting":20,"labeledStatements":633,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":31,"setTimeout":0,"setInterval":0}
+  - minification: {"averageLineLength":2379.0833333333335,"nonEmptyLines":36,"totalLength":85683}
+  - deadCode: {"unreachableAfterReturn":231,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### app.min_1754417748002.js (Score: 68.0%)
+- Tipo: javascript
+- Tamanho: 142251 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":248,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":249,"suspiciousRatio":"0.996"}
+  - controlFlow: {"switchStatements":10,"deepNesting":9,"labeledStatements":575,"breakContinue":0}
+  - dynamicEvaluation: {"eval":2,"function":0,"setTimeout":1,"setInterval":0}
+  - deadCode: {"unreachableAfterReturn":180,"alwaysFalseIf":0,"alwaysTrueIf":0}
+

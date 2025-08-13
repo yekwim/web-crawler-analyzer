@@ -1,0 +1,12 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: hotjar-726326_1754457908460
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 15151 bytes
+- Tamanho final: 16318 bytes
+- Redução: -7.7%
+

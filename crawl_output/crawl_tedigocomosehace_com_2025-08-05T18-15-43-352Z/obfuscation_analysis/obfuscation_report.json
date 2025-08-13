@@ -1,0 +1,479 @@
+{
+  "timestamp": "2025-08-05T18:15:51.047Z",
+  "summary": {
+    "totalFiles": 7,
+    "suspicious": 4,
+    "techniques": [
+      "variable_obfuscation",
+      "control_flow_obfuscation",
+      "dynamic_evaluation",
+      "dead_code_injection",
+      "string_obfuscation",
+      "encoding_obfuscation",
+      "minification"
+    ]
+  },
+  "suspiciousFiles": [
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/common.min_1754417747746.js",
+      "name": "common.min_1754417747746.js",
+      "type": "javascript",
+      "size": 14224,
+      "suspiciousScore": 0.93,
+      "techniques": [
+        "string_obfuscation",
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "encoding_obfuscation",
+        "dead_code_injection"
+      ],
+      "details": {
+        "stringObfuscation": {
+          "hexStrings": 144,
+          "unicodeStrings": 218,
+          "charCodes": 3,
+          "base64": 1,
+          "splitJoin": 0
+        },
+        "variableObfuscation": {
+          "singleChar": 22,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 35,
+          "suspiciousRatio": "0.629"
+        },
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 1,
+          "labeledStatements": 46,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 1,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "encodingObfuscation": {
+          "base64Decode": 1,
+          "unescape": 1,
+          "decodeURI": 2,
+          "parseInt": 0
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 23,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery-ui-1.10.4.custom.min_1754417748245.js",
+      "name": "jquery-ui-1.10.4.custom.min_1754417748245.js",
+      "type": "javascript",
+      "size": 236099,
+      "suspiciousScore": 0.8300000000000001,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "encoding_obfuscation",
+        "minification",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 485,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 500,
+          "suspiciousRatio": "0.970"
+        },
+        "controlFlow": {
+          "switchStatements": 21,
+          "deepNesting": 24,
+          "labeledStatements": 2090,
+          "breakContinue": 1
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 19,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "encodingObfuscation": {
+          "base64Decode": 0,
+          "unescape": 0,
+          "decodeURI": 2,
+          "parseInt": 6
+        },
+        "minification": {
+          "averageLineLength": 1086.8617511520738,
+          "nonEmptyLines": 217,
+          "totalLength": 236099
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 228,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery.min_1754417747779.js",
+      "name": "jquery.min_1754417747779.js",
+      "type": "javascript",
+      "size": 85683,
+      "suspiciousScore": 0.7300000000000001,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "minification",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 272,
+          "randomLike": 0,
+          "underscorePrefixed": 2,
+          "hexLike": 0,
+          "totalVariables": 338,
+          "suspiciousRatio": "0.811"
+        },
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 20,
+          "labeledStatements": 633,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 31,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "minification": {
+          "averageLineLength": 2379.0833333333335,
+          "nonEmptyLines": 36,
+          "totalLength": 85683
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 231,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/app.min_1754417748002.js",
+      "name": "app.min_1754417748002.js",
+      "type": "javascript",
+      "size": 142251,
+      "suspiciousScore": 0.68,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 248,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 249,
+          "suspiciousRatio": "0.996"
+        },
+        "controlFlow": {
+          "switchStatements": 10,
+          "deepNesting": 9,
+          "labeledStatements": 575,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 2,
+          "function": 0,
+          "setTimeout": 1,
+          "setInterval": 0
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 180,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    }
+  ],
+  "allFiles": [
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/common.min_1754417747746.js",
+      "name": "common.min_1754417747746.js",
+      "type": "javascript",
+      "size": 14224,
+      "suspiciousScore": 0.93,
+      "techniques": [
+        "string_obfuscation",
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "encoding_obfuscation",
+        "dead_code_injection"
+      ],
+      "details": {
+        "stringObfuscation": {
+          "hexStrings": 144,
+          "unicodeStrings": 218,
+          "charCodes": 3,
+          "base64": 1,
+          "splitJoin": 0
+        },
+        "variableObfuscation": {
+          "singleChar": 22,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 35,
+          "suspiciousRatio": "0.629"
+        },
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 1,
+          "labeledStatements": 46,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 1,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "encodingObfuscation": {
+          "base64Decode": 1,
+          "unescape": 1,
+          "decodeURI": 2,
+          "parseInt": 0
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 23,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery-ui-1.10.4.custom.min_1754417748245.js",
+      "name": "jquery-ui-1.10.4.custom.min_1754417748245.js",
+      "type": "javascript",
+      "size": 236099,
+      "suspiciousScore": 0.8300000000000001,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "encoding_obfuscation",
+        "minification",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 485,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 500,
+          "suspiciousRatio": "0.970"
+        },
+        "controlFlow": {
+          "switchStatements": 21,
+          "deepNesting": 24,
+          "labeledStatements": 2090,
+          "breakContinue": 1
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 19,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "encodingObfuscation": {
+          "base64Decode": 0,
+          "unescape": 0,
+          "decodeURI": 2,
+          "parseInt": 6
+        },
+        "minification": {
+          "averageLineLength": 1086.8617511520738,
+          "nonEmptyLines": 217,
+          "totalLength": 236099
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 228,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery.min_1754417747779.js",
+      "name": "jquery.min_1754417747779.js",
+      "type": "javascript",
+      "size": 85683,
+      "suspiciousScore": 0.7300000000000001,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "minification",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 272,
+          "randomLike": 0,
+          "underscorePrefixed": 2,
+          "hexLike": 0,
+          "totalVariables": 338,
+          "suspiciousRatio": "0.811"
+        },
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 20,
+          "labeledStatements": 633,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 0,
+          "function": 31,
+          "setTimeout": 0,
+          "setInterval": 0
+        },
+        "minification": {
+          "averageLineLength": 2379.0833333333335,
+          "nonEmptyLines": 36,
+          "totalLength": 85683
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 231,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/app.min_1754417748002.js",
+      "name": "app.min_1754417748002.js",
+      "type": "javascript",
+      "size": 142251,
+      "suspiciousScore": 0.68,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dynamic_evaluation",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 248,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 249,
+          "suspiciousRatio": "0.996"
+        },
+        "controlFlow": {
+          "switchStatements": 10,
+          "deepNesting": 9,
+          "labeledStatements": 575,
+          "breakContinue": 0
+        },
+        "dynamicEvaluation": {
+          "eval": 2,
+          "function": 0,
+          "setTimeout": 1,
+          "setInterval": 0
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 180,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/ui.min_1754417747277.js",
+      "name": "ui.min_1754417747277.js",
+      "type": "javascript",
+      "size": 25602,
+      "suspiciousScore": 0.48,
+      "techniques": [
+        "variable_obfuscation",
+        "control_flow_obfuscation",
+        "dead_code_injection"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 81,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 84,
+          "suspiciousRatio": "0.964"
+        },
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 5,
+          "labeledStatements": 213,
+          "breakContinue": 0
+        },
+        "deadCode": {
+          "unreachableAfterReturn": 15,
+          "alwaysFalseIf": 0,
+          "alwaysTrueIf": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jquery.ui.datepicker-pt-BR_1754417747781.js",
+      "name": "jquery.ui.datepicker-pt-BR_1754417747781.js",
+      "type": "javascript",
+      "size": 1059,
+      "suspiciousScore": 0.25,
+      "techniques": [
+        "control_flow_obfuscation"
+      ],
+      "details": {
+        "controlFlow": {
+          "switchStatements": 0,
+          "deepNesting": 0,
+          "labeledStatements": 18,
+          "breakContinue": 0
+        }
+      }
+    },
+    {
+      "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/jstz.min_1754417747781.js",
+      "name": "jstz.min_1754417747781.js",
+      "type": "javascript",
+      "size": 6927,
+      "suspiciousScore": 0.2,
+      "techniques": [
+        "variable_obfuscation"
+      ],
+      "details": {
+        "variableObfuscation": {
+          "singleChar": 10,
+          "randomLike": 0,
+          "underscorePrefixed": 0,
+          "hexLike": 0,
+          "totalVariables": 10,
+          "suspiciousRatio": "1.000"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+# RELATÓRIO DE ANÁLISE DE OFUSCAÇÃO
+
+Gerado em: 2025-08-06T04:04:03.201Z
+
+## RESUMO
+- Total de arquivos analisados: 3
+- Arquivos suspeitos: 3
+- Técnicas detectadas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection
+
+## ARQUIVOS SUSPEITOS
+
+### Chart.bundle.min_1754453037197.js (Score: 98.0%)
+- Tipo: javascript
+- Tamanho: 226227 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection
+- Detalhes:
+  - stringObfuscation: {"hexStrings":0,"unicodeStrings":14,"charCodes":0,"base64":0,"splitJoin":0}
+  - variableObfuscation: {"singleChar":849,"randomLike":0,"underscorePrefixed":7,"hexLike":0,"totalVariables":1088,"suspiciousRatio":"0.787"}
+  - controlFlow: {"switchStatements":12,"deepNesting":26,"labeledStatements":2526,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":2,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":0,"unescape":0,"decodeURI":0,"parseInt":4}
+  - minification: {"averageLineLength":32317.14285714286,"nonEmptyLines":7,"totalLength":226227}
+  - deadCode: {"unreachableAfterReturn":496,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### Chart.bundle.min_1754453039109.js (Score: 98.0%)
+- Tipo: javascript
+- Tamanho: 226227 bytes
+- Técnicas: string_obfuscation, variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, encoding_obfuscation, minification, dead_code_injection
+- Detalhes:
+  - stringObfuscation: {"hexStrings":0,"unicodeStrings":14,"charCodes":0,"base64":0,"splitJoin":0}
+  - variableObfuscation: {"singleChar":849,"randomLike":0,"underscorePrefixed":7,"hexLike":0,"totalVariables":1088,"suspiciousRatio":"0.787"}
+  - controlFlow: {"switchStatements":12,"deepNesting":26,"labeledStatements":2526,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":2,"setTimeout":0,"setInterval":0}
+  - encodingObfuscation: {"base64Decode":0,"unescape":0,"decodeURI":0,"parseInt":4}
+  - minification: {"averageLineLength":32317.14285714286,"nonEmptyLines":7,"totalLength":226227}
+  - deadCode: {"unreachableAfterReturn":496,"alwaysFalseIf":0,"alwaysTrueIf":0}
+
+### index.6cee1c2c_1754453036776.js (Score: 73.0%)
+- Tipo: javascript
+- Tamanho: 23065 bytes
+- Técnicas: variable_obfuscation, control_flow_obfuscation, dynamic_evaluation, minification, dead_code_injection
+- Detalhes:
+  - variableObfuscation: {"singleChar":97,"randomLike":0,"underscorePrefixed":0,"hexLike":0,"totalVariables":97,"suspiciousRatio":"1.000"}
+  - controlFlow: {"switchStatements":5,"deepNesting":2,"labeledStatements":25,"breakContinue":0}
+  - dynamicEvaluation: {"eval":0,"function":1,"setTimeout":0,"setInterval":0}
+  - minification: {"averageLineLength":7687.333333333333,"nonEmptyLines":3,"totalLength":23065}
+  - deadCode: {"unreachableAfterReturn":39,"alwaysFalseIf":0,"alwaysTrueIf":0}
+

@@ -1,0 +1,13 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: e5a4ad3d5f85bbf73a27_1754536073250
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- unicode_string_decoding
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 326552 bytes
+- Tamanho final: 345555 bytes
+- Redução: -5.8%
+

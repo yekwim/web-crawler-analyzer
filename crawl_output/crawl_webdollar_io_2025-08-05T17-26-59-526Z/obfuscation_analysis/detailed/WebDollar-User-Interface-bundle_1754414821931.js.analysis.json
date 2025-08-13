@@ -1,0 +1,74 @@
+{
+  "detectedTechniques": [
+    "string_obfuscation",
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "dynamic_evaluation",
+    "encoding_obfuscation",
+    "minification",
+    "dead_code_injection",
+    "anti_debug"
+  ],
+  "suspiciousScore": 1,
+  "details": {
+    "stringObfuscation": {
+      "hexStrings": 1,
+      "unicodeStrings": 73,
+      "charCodes": 0,
+      "base64": 0,
+      "splitJoin": 1
+    },
+    "variableObfuscation": {
+      "singleChar": 2542,
+      "randomLike": 0,
+      "underscorePrefixed": 23,
+      "hexLike": 0,
+      "totalVariables": 3039,
+      "suspiciousRatio": "0.844"
+    },
+    "controlFlow": {
+      "switchStatements": 64,
+      "deepNesting": 187,
+      "labeledStatements": 14030,
+      "breakContinue": 0
+    },
+    "dynamicEvaluation": {
+      "eval": 0,
+      "function": 10,
+      "setTimeout": 0,
+      "setInterval": 0
+    },
+    "encodingObfuscation": {
+      "base64Decode": 0,
+      "unescape": 6,
+      "decodeURI": 3,
+      "parseInt": 1
+    },
+    "minification": {
+      "averageLineLength": 26386.14285714286,
+      "nonEmptyLines": 28,
+      "totalLength": 738839
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 1305,
+      "alwaysFalseIf": 0,
+      "alwaysTrueIf": 0
+    },
+    "antiDebug": {
+      "debuggerStatement": 0,
+      "consoleLog": 21,
+      "devtools": 8,
+      "timing": 4
+    }
+  },
+  "metrics": {
+    "totalLines": 28,
+    "nonEmptyLines": 28,
+    "totalCharacters": 738839,
+    "averageLineLength": 26386.14285714286,
+    "entropy": 5.500243076440837
+  },
+  "filePath": "crawl_output/crawl_webdollar_io_2025-08-05T17-26-59-526Z/js/WebDollar-User-Interface-bundle_1754414821931.js",
+  "fileType": "javascript",
+  "size": 738839
+}

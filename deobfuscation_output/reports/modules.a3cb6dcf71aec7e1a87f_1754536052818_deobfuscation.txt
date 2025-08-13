@@ -1,0 +1,12 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: modules.a3cb6dcf71aec7e1a87f_1754536052818
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 230597 bytes
+- Tamanho final: 249166 bytes
+- Redução: -8.1%
+

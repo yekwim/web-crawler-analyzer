@@ -1,0 +1,64 @@
+{
+  "timestamp": "2025-08-05T23:06:47.688Z",
+  "overview": {
+    "totalFiles": 2,
+    "suspiciousFiles": 2,
+    "suspiciousPercentage": "100.00",
+    "commonTechniques": [
+      "string_obfuscation",
+      "variable_obfuscation",
+      "control_flow_obfuscation",
+      "dynamic_evaluation",
+      "encoding_obfuscation",
+      "minification",
+      "dead_code_injection"
+    ]
+  },
+  "riskLevels": {
+    "high": [
+      {
+        "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_localhost_2025-08-05T23-06-36-107Z/js/Chart.bundle.min_1754435199901.js",
+        "name": "Chart.bundle.min_1754435199901.js",
+        "score": 0.9800000000000001,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "encoding_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "path": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_localhost_2025-08-05T23-06-36-107Z/js/index.6cee1c2c_1754435198965.js",
+        "name": "index.6cee1c2c_1754435198965.js",
+        "score": 0.7300000000000001,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "minification",
+          "dead_code_injection"
+        ]
+      }
+    ],
+    "low": []
+  },
+  "recommendations": [
+    {
+      "type": "STRING_OBFUSCATION",
+      "severity": "MEDIUM",
+      "description": "Strings ofuscadas detectadas. Recomenda-se análise manual para determinar se é ofuscação maliciosa ou legítima.",
+      "action": "Extrair e decodificar strings para análise de conteúdo"
+    },
+    {
+      "type": "DYNAMIC_CODE",
+      "severity": "HIGH",
+      "description": "Uso de eval() ou Function() detectado. Alto risco de execução de código malicioso.",
+      "action": "Análise detalhada do código dinâmico executado"
+    }
+  ]
+}

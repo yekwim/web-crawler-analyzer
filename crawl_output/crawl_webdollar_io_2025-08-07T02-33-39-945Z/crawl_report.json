@@ -1,0 +1,28 @@
+{
+  "sessionId": 1754534019946,
+  "timestamp": "2025-08-07T02:33:56.345Z",
+  "duration": "11.82s",
+  "statistics": {
+    "pagesProcessed": 1,
+    "pagesFailed": 0,
+    "resources": {
+      "wasm": 1,
+      "js": 18
+    }
+  },
+  "failedUrls": [],
+  "config": {
+    "maxDepth": 3,
+    "maxPages": 50,
+    "timeout": 30000,
+    "concurrentPages": 2,
+    "retryAttempts": 2,
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
+    "allowExternalDomains": false,
+    "allowSubdomains": true,
+    "maxExternalDepth": 1,
+    "maxExternalLinksPerDomain": 3,
+    "allowedDomains": [],
+    "blockedDomains": []
+  }
+}

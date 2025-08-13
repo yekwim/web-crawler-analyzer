@@ -1,0 +1,12 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: argon2-asm.min_1754536059383
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 97364 bytes
+- Tamanho final: 107739 bytes
+- Redução: -10.7%
+

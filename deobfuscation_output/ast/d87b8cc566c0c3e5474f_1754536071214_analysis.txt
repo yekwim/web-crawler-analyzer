@@ -1,0 +1,136 @@
+# ANÁLISE AST: d87b8cc566c0c3e5474f_1754536071214
+
+## ESTATÍSTICAS GERAIS
+- Total de nós: 4125
+- Profundidade máxima: 45
+- Score de complexidade: 244
+
+## TIPOS DE NÓS
+- Program: 1
+- ExpressionStatement: 57
+- CallExpression: 249
+- MemberExpression: 259
+- AssignmentExpression: 107
+- Identifier: 1347
+- LogicalExpression: 73
+- ArrayExpression: 28
+- Literal: 746
+- ObjectExpression: 35
+- Property: 77
+- FunctionExpression: 42
+- BlockStatement: 87
+- VariableDeclaration: 57
+- VariableDeclarator: 141
+- SequenceExpression: 42
+- ReturnStatement: 47
+- ArrowFunctionExpression: 1
+- UnaryExpression: 189
+- ThisExpression: 17
+- ConditionalExpression: 26
+- FunctionDeclaration: 26
+- BinaryExpression: 408
+- ForStatement: 13
+- UpdateExpression: 16
+- ForInStatement: 1
+- DoWhileStatement: 2
+- IfStatement: 17
+- ThrowStatement: 1
+- NewExpression: 5
+- TryStatement: 2
+- CatchClause: 2
+- EmptyStatement: 2
+- WhileStatement: 1
+- BreakStatement: 1
+
+## FUNÇÕES (68)
+- <anonymous>(e, t, n) [linha 2]
+- <anonymous>(e, t, n) [linha 4]
+- <anonymous>() [linha 6]
+- <anonymous>() [linha 12]
+- <anonymous>() [linha 13]
+- <anonymous>() [linha 15]
+- <anonymous>() [linha 16]
+- <anonymous>(t) [linha 22]
+- <anonymous>(e, t, n) [linha 27]
+- <anonymous>() [linha 29]
+- <anonymous>() [linha 33]
+- <anonymous>(e) [linha 37]
+- <anonymous>() [linha 38]
+- e(t) [linha 39]
+- <anonymous>(e) [linha 40]
+- <anonymous>(e) [linha 41]
+- t() [linha 43]
+- <anonymous>(e) [linha 44]
+- c(e, t) [linha 52]
+- s(e, t) [linha 54]
+- f(e) [linha 56]
+- d(e, t, n) [linha 58]
+- p(e, t, n) [linha 60]
+- v(e, t, n, o, i) [linha 62]
+- y(e, t, o, r) [linha 67]
+- m(e) [linha 74]
+- <anonymous>(e, t, n, r) [linha 76]
+- s(t) [linha 81]
+- <anonymous>(e) [linha 86]
+- <anonymous>() [linha 91]
+- <anonymous>(e) [linha 96]
+- <anonymous>(e, t, n) [linha 97]
+- <anonymous>(e, t, n) [linha 103]
+- <anonymous>(e) [linha 107]
+- O(e) [linha 115]
+- <anonymous>() [linha 117]
+- <anonymous>(e) [linha 118]
+- V(e) [linha 120]
+- z(e) [linha 123]
+- M() [linha 126]
+- j(e) [linha 128]
+- q() [linha 131]
+- F(e, t, n) [linha 133]
+- H(y, L) [linha 135]
+- <anonymous>() [linha 142]
+- E(e) [linha 146]
+- P(e) [linha 150]
+- k(e) [linha 153]
+- $(e) [linha 157]
+- <anonymous>(e, t) [linha 163]
+- <anonymous>(e) [linha 164]
+- <anonymous>(e, t) [linha 165]
+- <anonymous>(e, t) [linha 167]
+- <anonymous>(f, Y) [linha 170]
+- a0f() [linha 179]
+- <anonymous>() [linha 181]
+- <anonymous>() [linha 184]
+- <anonymous>(f, Y) [linha 186]
+- <anonymous>() [linha 188]
+- <anonymous>() [linha 190]
+- <anonymous>() [linha 192]
+- a0Y(f, Y) [linha 194]
+- <anonymous>(A, Q) [linha 196]
+- <anonymous>(R) [linha 200]
+- <anonymous>(R, D) [linha 211]
+- <anonymous>() [linha 231]
+- <anonymous>(D) [linha 236]
+- j(D, V) [linha 239]
+
+## VARIÁVEIS (141)
+- o [linha 3]
+- o [linha 8]
+- r [linha 16]
+- e [linha 17]
+- t [linha 17]
+- n [linha 17]
+- a [linha 27]
+- o [linha 31]
+- r [linha 31]
+- a [linha 31]
+- i [linha 33]
+- e [linha 34]
+- t [linha 34]
+- t [linha 45]
+- n [linha 48]
+- o [linha 49]
+- n [linha 51]
+- o [linha 51]
+- r [linha 51]
+- a [linha 51]
+... e mais 121 variáveis

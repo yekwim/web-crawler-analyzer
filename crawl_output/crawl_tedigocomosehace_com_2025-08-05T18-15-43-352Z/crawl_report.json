@@ -1,0 +1,32 @@
+{
+  "sessionId": 1754417743354,
+  "timestamp": "2025-08-05T18:15:50.927Z",
+  "duration": "7.42s",
+  "statistics": {
+    "pagesProcessed": 1,
+    "pagesFailed": 0,
+    "externalDomainsVisited": 0,
+    "externalLinksPerDomain": {},
+    "resources": {
+      "wasm": 0,
+      "js": 7
+    }
+  },
+  "failedUrls": [],
+  "config": {
+    "maxDepth": 2,
+    "maxPages": 50,
+    "timeout": 30000,
+    "concurrentPages": 3,
+    "retryAttempts": 2,
+    "respectRobotsTxt": true,
+    "userAgent": "WebCrawlerAnalyzer/1.0",
+    "allowExternalDomains": false,
+    "allowSubdomains": true,
+    "allowedDomains": [],
+    "blockedDomains": [],
+    "maxExternalDepth": 1,
+    "maxExternalLinksPerDomain": 3,
+    "skipAnalysis": false
+  }
+}

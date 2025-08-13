@@ -1,0 +1,45 @@
+{
+  "detectedTechniques": [
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "minification",
+    "dead_code_injection"
+  ],
+  "suspiciousScore": 0.53,
+  "details": {
+    "variableObfuscation": {
+      "singleChar": 74,
+      "randomLike": 0,
+      "underscorePrefixed": 1,
+      "hexLike": 0,
+      "totalVariables": 74,
+      "suspiciousRatio": "1.014"
+    },
+    "controlFlow": {
+      "switchStatements": 0,
+      "deepNesting": 2,
+      "labeledStatements": 181,
+      "breakContinue": 0
+    },
+    "minification": {
+      "averageLineLength": 3782,
+      "nonEmptyLines": 4,
+      "totalLength": 15133
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 33,
+      "alwaysFalseIf": 0,
+      "alwaysTrueIf": 0
+    }
+  },
+  "metrics": {
+    "totalLines": 6,
+    "nonEmptyLines": 4,
+    "totalCharacters": 15133,
+    "averageLineLength": 3782,
+    "entropy": 5.411407864051122
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_webdollar_io_2025-08-05T18-36-12-095Z/js/hotjar-726326_1754418974794.js",
+  "fileType": "javascript",
+  "size": 15133
+}

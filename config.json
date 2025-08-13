@@ -1,0 +1,19 @@
+{
+  "crawler": {
+    "maxDepth": 2,
+    "maxPages": 15,
+    "timeout": 60000,
+    "concurrentPages": 3,
+    "maxExternalLinksPerDomain": 3,
+    "userAgent": "WebCrawlerAnalyzer/1.0"
+  },
+  "analyzer": {
+    "suspicionThreshold": 0.6,
+    "enableDetailedAnalysis": true,
+    "wasmToolsPath": "wasm2wat"
+  },
+  "output": {
+    "baseDir": "./crawl_output",
+    "keepLogs": true
+  }
+}

@@ -1,0 +1,15 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: WebDollar-Protocol-bundle_1754457907387
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- hex_string_decoding
+- unicode_string_decoding
+- math_expression_simplification
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 3950436 bytes
+- Tamanho final: 4175028 bytes
+- Redução: -5.7%
+

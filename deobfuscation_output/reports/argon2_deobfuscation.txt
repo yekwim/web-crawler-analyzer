@@ -1,0 +1,13 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: argon2
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- comment_addition
+- wat_formatting
+
+## MÉTRICAS
+- Tamanho original: 278383 bytes
+- Tamanho final: 137262 bytes
+- Redução: 50.7%
+

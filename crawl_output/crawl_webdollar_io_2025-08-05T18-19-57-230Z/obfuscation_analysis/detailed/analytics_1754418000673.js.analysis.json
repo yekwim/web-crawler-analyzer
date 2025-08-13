@@ -1,0 +1,52 @@
+{
+  "detectedTechniques": [
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "encoding_obfuscation",
+    "minification",
+    "dead_code_injection"
+  ],
+  "suspiciousScore": 0.6300000000000001,
+  "details": {
+    "variableObfuscation": {
+      "singleChar": 292,
+      "randomLike": 0,
+      "underscorePrefixed": 0,
+      "hexLike": 0,
+      "totalVariables": 400,
+      "suspiciousRatio": "0.730"
+    },
+    "controlFlow": {
+      "switchStatements": 7,
+      "deepNesting": 27,
+      "labeledStatements": 250,
+      "breakContinue": 17
+    },
+    "encodingObfuscation": {
+      "base64Decode": 0,
+      "unescape": 0,
+      "decodeURI": 6,
+      "parseInt": 0
+    },
+    "minification": {
+      "averageLineLength": 506.84466019417476,
+      "nonEmptyLines": 103,
+      "totalLength": 52310
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 152,
+      "alwaysFalseIf": 0,
+      "alwaysTrueIf": 0
+    }
+  },
+  "metrics": {
+    "totalLines": 106,
+    "nonEmptyLines": 103,
+    "totalCharacters": 52310,
+    "averageLineLength": 506.84466019417476,
+    "entropy": 5.514671332815282
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_webdollar_io_2025-08-05T18-19-57-230Z/js/analytics_1754418000673.js",
+  "fileType": "javascript",
+  "size": 52310
+}

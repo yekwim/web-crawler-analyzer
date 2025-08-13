@@ -1,0 +1,142 @@
+# ANÁLISE ESTRUTURAL WASM: argon2
+
+## FUNÇÕES (97)
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+- <unnamed>
+
+## IMPORTS (13)
+- env.DYNAMICTOP_PTR (global (;0;)
+- env.STACKTOP (global (;1;)
+- env.STACK_MAX (global (;2;)
+- env.enlargeMemory (func (;0;)
+- env.getTotalMemory (func (;1;)
+- env.abortOnCannotGrowMemory (func (;2;)
+- env._pthread_join (func (;3;)
+- env._emscripten_memcpy_big (func (;4;)
+- env.___setErrNo (func (;5;)
+- env.memory (memory (;0;)
+- env.table (table (;0;)
+- env.memoryBase (global (;3;)
+- env.tableBase (global (;4;)
+
+## EXPORTS (16)
+- _sbrk (func 64)
+- getTempRet0 (func 12)
+- _free (func 59)
+- runPostSets (func 63)
+- setTempRet0 (func 11)
+- establishStackSpace (func 9)
+- _argon2_error_message (func 32)
+- _memset (func 65)
+- _malloc (func 58)
+- _emscripten_get_global_libc (func 61)
+- _memcpy (func 66)
+- stackAlloc (func 6)
+- setThrew (func 10)
+- _argon2_hash (func 31)
+- stackRestore (func 8)
+- stackSave (func 7)
+
+## ESTATÍSTICAS
+- Segmentos de dados: 4
+
+## INSTRUÇÕES COMUNS
+- call: 474
+- i32.const: 1659
+- i32.add: 594
+- br_if: 71

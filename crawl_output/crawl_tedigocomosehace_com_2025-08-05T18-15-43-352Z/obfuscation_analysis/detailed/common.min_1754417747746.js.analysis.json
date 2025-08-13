@@ -1,0 +1,61 @@
+{
+  "detectedTechniques": [
+    "string_obfuscation",
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "dynamic_evaluation",
+    "encoding_obfuscation",
+    "dead_code_injection"
+  ],
+  "suspiciousScore": 0.93,
+  "details": {
+    "stringObfuscation": {
+      "hexStrings": 144,
+      "unicodeStrings": 218,
+      "charCodes": 3,
+      "base64": 1,
+      "splitJoin": 0
+    },
+    "variableObfuscation": {
+      "singleChar": 22,
+      "randomLike": 0,
+      "underscorePrefixed": 0,
+      "hexLike": 0,
+      "totalVariables": 35,
+      "suspiciousRatio": "0.629"
+    },
+    "controlFlow": {
+      "switchStatements": 0,
+      "deepNesting": 1,
+      "labeledStatements": 46,
+      "breakContinue": 0
+    },
+    "dynamicEvaluation": {
+      "eval": 0,
+      "function": 1,
+      "setTimeout": 0,
+      "setInterval": 0
+    },
+    "encodingObfuscation": {
+      "base64Decode": 1,
+      "unescape": 1,
+      "decodeURI": 2,
+      "parseInt": 0
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 23,
+      "alwaysFalseIf": 0,
+      "alwaysTrueIf": 0
+    }
+  },
+  "metrics": {
+    "totalLines": 54,
+    "nonEmptyLines": 53,
+    "totalCharacters": 14224,
+    "averageLineLength": 267.37735849056605,
+    "entropy": 5.669755162975498
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/common.min_1754417747746.js",
+  "fileType": "javascript",
+  "size": 14224
+}

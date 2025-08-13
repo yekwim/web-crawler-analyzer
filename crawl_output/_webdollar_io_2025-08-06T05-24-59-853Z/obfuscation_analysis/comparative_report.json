@@ -1,0 +1,270 @@
+{
+  "timestamp": "2025-08-07T01:11:42.639Z",
+  "overview": {
+    "totalFiles": 19,
+    "suspiciousFiles": 9,
+    "suspiciousPercentage": "47.37",
+    "commonTechniques": [
+      "variable_obfuscation",
+      "control_flow_obfuscation",
+      "minification",
+      "dead_code_injection",
+      "string_obfuscation",
+      "dynamic_evaluation",
+      "encoding_obfuscation",
+      "anti_debug"
+    ]
+  },
+  "riskLevels": {
+    "high": [
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/96a890064a0af5128b83_1754457907485.js",
+        "name": "96a890064a0af5128b83_1754457907485.js",
+        "score": 1,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "encoding_obfuscation",
+          "minification",
+          "dead_code_injection",
+          "anti_debug"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/WebDollar-User-Interface-bundle_1754457906726.js",
+        "name": "WebDollar-User-Interface-bundle_1754457906726.js",
+        "score": 1,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "encoding_obfuscation",
+          "minification",
+          "dead_code_injection",
+          "anti_debug"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/e5a4ad3d5f85bbf73a27_1754457908379.js",
+        "name": "e5a4ad3d5f85bbf73a27_1754457908379.js",
+        "score": 0.9000000000000001,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "minification",
+          "dead_code_injection",
+          "anti_debug"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/modules.a3cb6dcf71aec7e1a87f_1754457909120.js",
+        "name": "modules.a3cb6dcf71aec7e1a87f_1754457909120.js",
+        "score": 0.8300000000000001,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "encoding_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      }
+    ],
+    "medium": [
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/04cf99822e03899dd319_1754457907401.js",
+        "name": "04cf99822e03899dd319_1754457907401.js",
+        "score": 0.53,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/140c88a3a7fbbcee02f5_1754457907401.js",
+        "name": "140c88a3a7fbbcee02f5_1754457907401.js",
+        "score": 0.53,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/3f942b4e396d712b97c1_1754457907402.js",
+        "name": "3f942b4e396d712b97c1_1754457907402.js",
+        "score": 0.5,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/455b4e2aa0f26c318d1a_1754457907402.js",
+        "name": "455b4e2aa0f26c318d1a_1754457907402.js",
+        "score": 0.5,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/48d60f64dea04fcc710c_1754457907402.js",
+        "name": "48d60f64dea04fcc710c_1754457907402.js",
+        "score": 0.5,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/8e8d83f93d9270406ef2_1754457907402.js",
+        "name": "8e8d83f93d9270406ef2_1754457907402.js",
+        "score": 0.53,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/9840fe781d7028a81657_1754457907487.js",
+        "name": "9840fe781d7028a81657_1754457907487.js",
+        "score": 0.5,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/WebDollar-Protocol-bundle_1754457907387.js",
+        "name": "WebDollar-Protocol-bundle_1754457907387.js",
+        "score": 0.7500000000000001,
+        "techniques": [
+          "string_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "encoding_obfuscation",
+          "dead_code_injection",
+          "anti_debug"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/analytics_1754457909830.js",
+        "name": "analytics_1754457909830.js",
+        "score": 0.6300000000000001,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "encoding_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/argon2-asm.min_1754457915922.js",
+        "name": "argon2-asm.min_1754457915922.js",
+        "score": 0.7300000000000001,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "dynamic_evaluation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/c889e65e875026daee31_1754457907493.js",
+        "name": "c889e65e875026daee31_1754457907493.js",
+        "score": 0.55,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection",
+          "anti_debug"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/d87b8cc566c0c3e5474f_1754457907487.js",
+        "name": "d87b8cc566c0c3e5474f_1754457907487.js",
+        "score": 0.53,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/hotjar-726326_1754457908460.js",
+        "name": "hotjar-726326_1754457908460.js",
+        "score": 0.53,
+        "techniques": [
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "minification",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/js_1754457908825.js",
+        "name": "js_1754457908825.js",
+        "score": 0.73,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "encoding_obfuscation",
+          "dead_code_injection"
+        ]
+      },
+      {
+        "path": "crawl_output/_webdollar_io_2025-08-06T05-24-59-853Z/js/js_1754457909610.js",
+        "name": "js_1754457909610.js",
+        "score": 0.73,
+        "techniques": [
+          "string_obfuscation",
+          "variable_obfuscation",
+          "control_flow_obfuscation",
+          "encoding_obfuscation",
+          "dead_code_injection"
+        ]
+      }
+    ],
+    "low": []
+  },
+  "recommendations": [
+    {
+      "type": "STRING_OBFUSCATION",
+      "severity": "MEDIUM",
+      "description": "Strings ofuscadas detectadas. Recomenda-se análise manual para determinar se é ofuscação maliciosa ou legítima.",
+      "action": "Extrair e decodificar strings para análise de conteúdo"
+    },
+    {
+      "type": "DYNAMIC_CODE",
+      "severity": "HIGH",
+      "description": "Uso de eval() ou Function() detectado. Alto risco de execução de código malicioso.",
+      "action": "Análise detalhada do código dinâmico executado"
+    },
+    {
+      "type": "ANTI_DEBUG",
+      "severity": "HIGH",
+      "description": "Técnicas anti-debug detectadas. Possível tentativa de evasão de análise.",
+      "action": "Executar em ambiente controlado para bypass das proteções"
+    }
+  ]
+}

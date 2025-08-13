@@ -1,0 +1,46 @@
+{
+  "detectedTechniques": [
+    "variable_obfuscation",
+    "control_flow_obfuscation",
+    "dynamic_evaluation",
+    "dead_code_injection"
+  ],
+  "suspiciousScore": 0.68,
+  "details": {
+    "variableObfuscation": {
+      "singleChar": 248,
+      "randomLike": 0,
+      "underscorePrefixed": 0,
+      "hexLike": 0,
+      "totalVariables": 249,
+      "suspiciousRatio": "0.996"
+    },
+    "controlFlow": {
+      "switchStatements": 10,
+      "deepNesting": 9,
+      "labeledStatements": 575,
+      "breakContinue": 0
+    },
+    "dynamicEvaluation": {
+      "eval": 2,
+      "function": 0,
+      "setTimeout": 1,
+      "setInterval": 0
+    },
+    "deadCode": {
+      "unreachableAfterReturn": 180,
+      "alwaysFalseIf": 0,
+      "alwaysTrueIf": 0
+    }
+  },
+  "metrics": {
+    "totalLines": 309,
+    "nonEmptyLines": 308,
+    "totalCharacters": 142251,
+    "averageLineLength": 460.8538961038961,
+    "entropy": 5.141267937453911
+  },
+  "filePath": "/home/ppgi/web-crawler-analyzer/crawl_output/crawl_tedigocomosehace_com_2025-08-05T18-15-43-352Z/js/app.min_1754417748002.js",
+  "fileType": "javascript",
+  "size": 142251
+}

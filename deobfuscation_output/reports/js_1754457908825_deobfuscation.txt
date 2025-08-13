@@ -1,0 +1,14 @@
+# RELATÓRIO DE DEOFUSCAÇÃO: js_1754457908825
+
+Status: SUCESSO
+
+## TÉCNICAS APLICADAS
+- hex_string_decoding
+- unicode_string_decoding
+- basic_formatting
+
+## MÉTRICAS
+- Tamanho original: 273320 bytes
+- Tamanho final: 301721 bytes
+- Redução: -10.4%
+
